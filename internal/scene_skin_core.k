@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_skin_core;
 
 import std;
 

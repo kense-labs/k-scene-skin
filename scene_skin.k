@@ -1,7 +1,7 @@
 namespace scene_skin;
 
 import std;
-import .internal.core;
+import .internal.scene_skin_core;
 
 struct SkinVertex {
     bone_count: i64 = 4,
@@ -37,5 +37,5 @@ fn apply_skin(req: SkinVertex&) -> SkinnedPos {
     if req.w0 + req.w1 != 1000 {
         return SkinnedPos { ok: false, rc: 3, .. };
     }
-    return SkinnedPos { ok: true, rc: 0, pos: core::blend2(req.p0, req.w0, req.p1, req.w1) };
+    return SkinnedPos { ok: true, rc: 0, pos: scene_skin_core::blend2(req.p0, req.w0, req.p1, req.w1) };
 }
