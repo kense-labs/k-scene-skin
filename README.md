@@ -1,6 +1,6 @@
 # k-scene-skin
 
-K1490 · 蒙皮计算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1490 · 蒙皮计算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 线性混合蒙皮(LBS)权重校验与加权变换器，强制双骨骼权重非负且归一化之和为 1000，防止越界骨骼索引。
 
@@ -11,7 +11,7 @@ K1490 · 蒙皮计算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_skin;`：
 
 ```sh
-k add kense-labs/k-scene-skin --version "^0.1.0"
+k add kense-labs/k-scene-skin --version "^0.1.1"
 k lock
 k audit
 ```
