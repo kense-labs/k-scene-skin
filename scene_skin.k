@@ -19,7 +19,7 @@ struct SkinnedPos {
     pos: i64  = 0,
 }
 
-fn skin_diagnostic(rc: i64) -> const u8[:] {
+inline fn skin_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "bone_index_out_of_bounds"; }
     if rc == 2 { return "negative_skin_weight"; }
@@ -27,7 +27,7 @@ fn skin_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn apply_skin(req: SkinVertex&) -> SkinnedPos {
+inline fn apply_skin(req: SkinVertex&) -> SkinnedPos {
     if req.bone_count <= 0 || req.b0 < 0 || req.b0 >= req.bone_count || req.b1 < 0 || req.b1 >= req.bone_count {
         return SkinnedPos { ok: false, rc: 1, .. };
     }
